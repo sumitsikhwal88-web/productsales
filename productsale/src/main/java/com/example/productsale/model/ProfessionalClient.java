@@ -10,6 +10,10 @@ public class ProfessionalClient {
     float costLaptopForHighRevenue = 900;
     float costHighEndPhone = 1150;
     float costMidRangePhone = 600;
+    float costLaptop = 1000;
+    int noOfHighEndPhone;
+    int noOfMidRangePhone;
+    int noOfLaptop;
 
     public int getClientId() {
         return clientId;
@@ -115,8 +119,4 @@ public class ProfessionalClient {
         this.noOfLaptop = noOfLaptop;
     }
 
-    float costLaptop = 1000;
-    int noOfHighEndPhone;
-    int noOfMidRangePhone;
-    int noOfLaptop;
 }
